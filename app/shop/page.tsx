@@ -1,8 +1,6 @@
 "use client";
 
 import { useState, useEffect } from 'react';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
 import { useCarrito } from '@/contexts/CarritoContext';
 import { Producto } from '@/types';
 import Image from 'next/image';
@@ -46,8 +44,6 @@ export default function Shop() {
 
   return (
     <>
-      <Header />
-
       <main className="bg-secondary text-primary min-h-screen pt-32 pb-20">
         <div className="container-custom">
           {/* Header Section */}
@@ -169,8 +165,6 @@ export default function Shop() {
           )}
         </div>
       </main>
-
-      <Footer />
     </>
   );
 }

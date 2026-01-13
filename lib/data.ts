@@ -164,7 +164,7 @@ export const productosData: Producto[] = [
     nombre: "Buso Japonexx",
     precio: 60000,
     disponibilidad: 1,
-    imagen: "/Toxxic/images/Frente camisaVm Violeta.jpg",
+    imagen: "/Toxxic/images/Frente camisa Violeta.jpg",
     imagenTrasera: "/Toxxic/images/Atras camisa Violeta.jpg",
     talla: "XL",
   },

@@ -17,6 +17,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(process.env.NEXT_PUBLIC_BASE_URL || 'http://localhost:3000'),
   title: {
     default: "TOXXIC CITY | Streetwear Premium Colombia",
     template: "%s | TOXXIC CITY"
@@ -62,6 +63,8 @@ export const metadata: Metadata = {
 
 import { ToastProvider } from "@/components/Toast";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 export default function RootLayout({
   children,
@@ -89,7 +92,9 @@ export default function RootLayout({
         <AuthProvider>
           <ToastProvider>
             <CarritoProvider>
+              <Header />
               {children}
+              <Footer />
               <WhatsAppButton />
             </CarritoProvider>
           </ToastProvider>

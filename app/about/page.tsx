@@ -1,13 +1,9 @@
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
 import Link from 'next/link';
 import Image from 'next/image';
 
 export default function About() {
   return (
     <>
-      <Header />
-
       <main className="bg-secondary text-primary min-h-screen">
         {/* About Hero */}
         <section className="pt-40 pb-24 text-center relative overflow-hidden">
@@ -85,8 +81,6 @@ export default function About() {
           </div>
         </section>
       </main>
-
-      <Footer />
     </>
   );
 }

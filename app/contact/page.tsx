@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from 'react';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
 import { useToast } from '@/components/Toast';
 
 export default function Contact() {
@@ -41,8 +39,6 @@ export default function Contact() {
 
   return (
     <>
-      <Header />
-
       <main className="bg-secondary text-primary min-h-screen">
         {/* Contact Hero */}
         <section className="pt-40 pb-24 text-center relative overflow-hidden">
@@ -165,8 +161,6 @@ export default function Contact() {
           </div>
         </section>
       </main>
-
-      <Footer />
     </>
   );
 }
